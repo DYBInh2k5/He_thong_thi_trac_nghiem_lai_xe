@@ -50,5 +50,8 @@ npm run build
 ## 📄 Giấy phép
 Dự án được phát triển nhằm mục đích học tập và hỗ trợ cộng đồng ôn thi GPLX.
 
+## 🔗 Liên kết
+- **Repository**: [https://github.com/DYBInh2k5/He_thong_thi_trac_nghiem_lai_xe](https://github.com/DYBInh2k5/He_thong_thi_trac_nghiem_lai_xe)
+
 ---
 *Chúc các bạn ôn tập tốt và đạt kết quả cao trong kỳ thi sát hạch!*

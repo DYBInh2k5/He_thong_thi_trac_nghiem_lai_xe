@@ -2,6 +2,10 @@
   "name": "on-thi-gplx-2025",
   "private": true,
   "version": "1.0.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/DYBInh2k5/He_thong_thi_trac_nghiem_lai_xe.git"
+  },
   "type": "module",
   "scripts": {
     "dev": "vite",
